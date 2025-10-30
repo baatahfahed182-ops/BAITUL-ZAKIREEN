@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Baitul Zaakireen — Illuminate Minds & Hearts</title>
+  <meta name="description" content="Baitul Zaakireen — Qur'an memorization, Arabic, Hadith, Seerah, and Islamic learning. Register, book lessons, donate, and contact us via WhatsApp."/>
+  <style>
+    :root{
+      --green:#0f7a3a;
+      --gold:#d6a24a;
+      --muted:#f6f7f4;
+      --dark:#072117;
+      --accent:var(--gold);
+      --radius:14px;
+      --max-w:1100px;
+      font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#fbfdfb 0%, #f3f7f3 100%);color:var(--dark)}
+    .container{max-width:var(--max-w);margin:32px auto;padding:20px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{width:64px;height:64px;flex:0 0 64px;border-radius:12px;background:linear-gradient(135deg,var(--green),#1aa170);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(15,122,58,0.12)}
+    .logo svg{width:42px;height:42px}
+    nav{display:flex;gap:12px;align-items:center}
+    .nav-link{padding:8px 12px;border-radius:10px;text-decoration:none;color:var(--dark);font-weight:600}
+    .cta{background:var(--green);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700;display:inline-flex;gap:8px;align-items:center}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin:28px 0}
+    .hero-card{background:white;border-radius:18px;padding:28px;box-shadow:0 10px 30px rgba(10,30,20,0.06)}
+    h1{font-size:28px;margin:0 0 8px}
+    p.lead{margin:0 0 16px;color:#345}
+    .actions{display:flex;gap:12px;align-items:center}
+    .btn{padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--green);color:white}
+    .btn-outline{background:transparent;border:2px solid var(--green);color:var(--green)}
+
+    /* Programs */
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .card{background:linear-gradient(180deg,white, #fbfdfb);padding:18px;border-radius:14px;box-shadow:0 8px 18px rgba(10,30,20,0.04)}
+    .card h3{margin:0 0 8px}
+    .small{font-size:13px;color:#556}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+
+    /* Contact / Footer */
+    footer{margin-top:36px;padding:18px;border-radius:12px;background:linear-gradient(90deg,#fff,#fbfbfa);display:flex;justify-content:space-between;align-items:center}
+    .socials{display:flex;gap:10px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .logo{width:56px;height:56px}
+    }
+    @media (max-width:480px){
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start;gap:12px}
+      footer{flex-direction:column;gap:12px;align-items:flex-start}
+    }
+
+    /* tiny form */
+    .form-row{display:flex;gap:8px}
+    input,textarea,select{padding:10px;border-radius:10px;border:1px solid #e6e6e6;width:100%;font-size:14px}
+    label{font-weight:600;font-size:14px}
+
+    /* booking badge */
+    .whatsapp-badge{position:fixed;right:18px;bottom:18px;background:linear-gradient(135deg,var(--green),#1aa170);color:white;padding:14px 16px;border-radius:999px;display:inline-flex;gap:10px;align-items:center;box-shadow:0 12px 30px rgba(10,30,20,0.16);text-decoration:none;font-weight:800}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo" aria-hidden>
+          <!-- Simple Islamic geometric logo -->
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Baitul Zaakireen logo">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#11a56a"/>
+                <stop offset="1" stop-color="#0f7a3a"/>
+              </linearGradient>
+            </defs>
+            <rect width="64" height="64" rx="10" fill="url(#g1)"/>
+            <path d="M32 14 L42 28 L32 42 L22 28 Z" fill="white" opacity="0.95"/>
+            <circle cx="32" cy="32" r="6" fill="rgba(255,255,255,0.95)"/>
+          </svg>
+        </div>
+        <div>
+          <div style="font-weight:800;letter-spacing:0.2px">Baitul Zaakireen</div>
+          <div style="font-size:12px;color:#556;margin-top:4px">Illuminate minds & hearts</div>
+        </div>
+      </a>
+
+      <nav>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#programs">Programs</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <a class="cta" href="#booking">Book Now</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Qur'an memorization, Arabic & Hadith — learn with us</h1>
+        <p class="lead">Join Baitul Zaakireen for structured classes in Qur’an memorization, Arabic language, Seerah, and Hadith. We teach children, youth, and adults — online and in-person.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#programs">View Programs</a>
+          <a class="btn btn-outline" href="#booking">Book via WhatsApp</a>
+        </div>
+
+        <div style="margin-top:16px;color:#334">
+          <strong>Programs include:</strong>
+          <div class="grid" style="margin-top:10px">
+            <div class="card">
+              <h3>Qur'an Memorization (Hifz)</h3>
+              <div class="small">Individual & group classes, tajweed-focused</div>
+            </div>
+            <div class="card">
+              <h3>Arabic Language</h3>
+              <div class="small">Beginner to advanced — reading, writing, conversation</div>
+            </div>
+            <div class="card">
+              <h3>Hadith & Seerah</h3>
+              <div class="small">Usable lessons for life and character building</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3 style="margin-top:0">Quick Booking</h3>
+        <p class="small">Click to start a WhatsApp chat with our registration team (fastest).</p>
+        <!-- WhatsApp link: international format for Ghana: +233 53 867 9643 -->
+        <a class="cta" href="https://wa.me/233538679643?text=Assalamu%20alaikum%20%2F%20Hello%20Baitul%20Zaakireen%21%20I%20want%20to%20register%20or%20get%20information%20about%20your%20programs." target="_blank" rel="noopener noreferrer">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2h-1l-2 2v-2H8a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4z"/></svg>
+          Chat on WhatsApp
+        </a>
+
+        <div style="margin-top:12px;font-size:13px;color:#556">
+          <strong>Contact</strong>
+          <div style="margin-top:6px">Phone: 0538679643</div>
+          <div style="margin-top:6px">Email: info@baitulzaakireen.example</div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:8px">
+      <div class="card">
+        <h2>About Baitul Zaakireen</h2>
+        <p class="small">Baitul Zaakireen is dedicated to providing quality Islamic education — from Qur'an memorization to Arabic and Hadith studies. Our courses combine traditional scholarship with modern teaching methods, available both online and locally.</p>
+      </div>
+    </section>
+
+    <section id="programs">
+      <h2 style="margin-top:18px">Our Programs</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Hifz — Qur'an Memorization</h3>
+          <div class="small">Structured plan, daily practice, and an experienced set of teachers.</div>
+        </div>
+        <div class="card">
+          <h3>Arabic — Language & Grammar</h3>
+          <div class="small">Course tracks for kids, teens, and adults.</div>
+        </div>
+        <div class="card">
+          <h3>Hadith Studies</h3>
+          <div class="small">Selected collections and practical lessons.</div>
+        </div>
+        <div class="card">
+          <h3>Seerah & Character Building</h3>
+          <div class="small">Interactive classes and mentorship.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 style="margin-top:18px">Gallery</h2>
+      <div class="gallery" aria-hidden>
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Classroom">
+        <img src="https://images.unsplash.com/photo-1529481504443-5b6c3b3b8b07?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Quran study">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Study group">
+      </div>
+    </section>
+
+    <section id="booking" style="margin-top:18px">
+      <div class="card">
+        <h2>Book a Class / Trial</h2>
+        <p class="small">Choose a program and message us on WhatsApp to schedule a free trial or register.</p>
+        <div style="margin-top:10px">
+          <label>Program</label>
+          <select>
+            <option>Qur'an Memorization</option>
+            <option>Arabic Language</option>
+            <option>Hadith & Seerah</option>
+          </select>
+        </div>
+        <div style="margin-top:10px">
+          <label>Your name</label>
+          <input placeholder="Full name" />
+        </div>
+        <div style="margin-top:10px">
+          <label>Phone / WhatsApp</label>
+          <input placeholder="e.g. +233 5X XXX XXXX" />
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="cta" href="https://wa.me/233538679643?text=Assalamu%20alaikum%20%2F%20Hello%20Baitul%20Zaakireen%21%20I%20want%20to%20book%20a%20trial%20for%20%5Bprogram%5D%20-%20Name%3A%20%5Bname%5D%20-%20Phone%3A%20%5Bphone%5D" target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+          <button class="btn" onclick="alert('This form is a demo. Use the WhatsApp button to complete booking.')">Submit</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:18px">
+      <div class="card">
+        <h2>Contact & Donations</h2>
+        <p class="small">For donations or enquiries, message us on WhatsApp or email <em>info@baitulzaakireen.example</em>.</p>
+        <div style="margin-top:8px;display:flex;gap:12px;flex-wrap:wrap">
+          <div style="min-width:180px">
+            <strong>WhatsApp</strong>
+            <div class="small">0538679643</div>
+          </div>
+          <div style="min-width:180px">
+            <strong>Email</strong>
+            <div class="small">info@baitulzaakireen.example</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <div style="font-weight:800">Baitul Zaakireen</div>
+        <div style="font-size:13px;color:#556;margin-top:6px">© " + new Date().getFullYear() + " Baitul Zaakireen — All rights reserved</div>
+      </div>
+      <div style="display:flex;gap:12px;align-items:center">
+        <div class="small">Follow us</div>
+        <div class="socials">
+          <a href="#">Facebook</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a class="whatsapp-badge" href="https://wa.me/233538679643?text=Assalamu%20alaikum%20%2F%20Hello%20Baitul%20Zaakireen%21%20I%20have%20a%20question%20about%20the%20programs." target="_blank" rel="noopener noreferrer">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2h-1l-2 2v-2H8a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4z"/></svg>
+    Book on WhatsApp
+  </a>
+
+  <script>
+    // small script to set the footer year correctly
+    (function(){
+      try{
+        var el = document.querySelector('footer div div:last-child');
+        if(el) el.textContent = '\u00A9 ' + new Date().getFullYear() + ' Baitul Zaakireen — All rights reserved';
+      }catch(e){}
+    })();
+  </script>
+</body>
+</html>
